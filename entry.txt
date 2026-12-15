@@ -1,0 +1,1 @@
+Character lock: [same face, same hairstyle, same outfit, same age] + [fixed seed / reference image] in every prompt, change only [action, camera angle, background]; add 'identical character, consistent identity, no redesign' and negative prompt 'different person, changed clothes, new hairstyle'.
